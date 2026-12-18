@@ -128,12 +128,13 @@
     .hero-card {
       margin: 48px auto 0;
       max-width: 900px;
-      min-height: 360px;
+      aspect-ratio: 1472 / 1024
+      min-height: 0px;
       border: 10px solid #f8f2e7;
       outline: 1px solid #cbbda7;
       background:
         linear-gradient(rgba(50,50,50,.10), rgba(50,50,50,.10)),
-        url('trida-1987.jpg') center/cover no-repeat,
+        url('trida-1987.jpg') center/contain no-repeat,
         #d8d0c2;
       display: grid;
       place-items: end center;
