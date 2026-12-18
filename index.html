@@ -125,22 +125,25 @@
 
     .cta:hover { transform: translateY(-1px); }
 
-    .hero-card {
-      margin: 48px auto 0;
-      max-width: 900px;
-      min-height: 360px;
-      border: 10px solid #f8f2e7;
-      outline: 1px solid #cbbda7;
-      background:
-        linear-gradient(rgba(50,50,50,.10), rgba(50,50,50,.10)),
-        url('trida-1987.jpg') center/cover no-repeat,
-        #d8d0c2;
-      display: grid;
-      place-items: end center;
-      border-radius: 4px;
-      box-shadow: 0 16px 40px rgba(0,0,0,.12);
-      overflow: hidden;
-    }
+    
+.hero-card {
+  margin: 48px auto 0;
+  width: 100%;
+  max-width: 900px;
+  aspect-ratio: 1472 / 1024;
+  min-height: 0;
+  border: 10px solid #f8f2e7;
+  outline: 1px solid #cbbda7;
+  background:
+    linear-gradient(rgba(50,50,50,.10), rgba(50,50,50,.10)),
+    url('trida-1987.jpg') center / contain no-repeat,
+    #d8d0c2;
+  display: grid;
+  place-items: end center;
+  border-radius: 4px;
+  box-shadow: 0 16px 40px rgba(0,0,0,.12);
+  overflow: hidden;
+}
 
     .photo-note {
       width: 100%;
